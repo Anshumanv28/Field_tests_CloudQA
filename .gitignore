@@ -1,0 +1,26 @@
+# Build output
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Test results
+TestResult.xml
+*.trx
+nunit-*.xml
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Images
+test_workflow.png
+
